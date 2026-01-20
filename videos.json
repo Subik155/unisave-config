@@ -1,0 +1,19 @@
+{
+  "updatedAt": "2026-01-19",
+  "videos": [
+    {
+      "id": "rent-1",
+      "title": "What's Inside The Largest Thrift Store in Sydney | Savers Superstore | Sydney NSW Australia 2024",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=hGZYNO3iAmw",
+      "tag": "Rent"
+    },
+    {
+      "id": "budget-1",
+      "title": "Fortnightly budget method for students",
+      "platform": "tiktok",
+      "url": "https://www.youtube.com/watch?v=Fxxasqvlr40",
+      "tag": "Budget"
+    }
+  ]
+}
