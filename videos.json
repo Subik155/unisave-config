@@ -11,8 +11,15 @@
     {
       "id": "budget-1",
       "title": "Fortnightly budget method for students",
-      "platform": "tiktok",
+      "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=Fxxasqvlr40",
+      "tag": "Budget"
+    },
+    {
+      "id": "budget-1",
+      "title": "Fortnightly budget method for students",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=0QTptBysD7I",
       "tag": "Budget"
     }
   ]
